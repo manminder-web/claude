@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+leads.csv
+leads.json
+.pytest_cache/
